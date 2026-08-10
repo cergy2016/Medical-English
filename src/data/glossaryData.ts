@@ -1,0 +1,33 @@
+import { GlossaryTerm } from '../types';
+
+export const glossaryTerms: GlossaryTerm[] = [
+  { term: "Abdomen", pos: "N", def: "The part of the body containing the stomach, intestines, and other digestive organs.", category: "Anatomy" },
+  { term: "Anesthesiologist", pos: "N", def: "A doctor who ensures a patient is unconscious or feels no pain during surgery.", category: "Staff" },
+  { term: "Bacteria", pos: "N", def: "Microscopic single-celled organisms that can cause disease and infection.", category: "Hygiene" },
+  { term: "BP (Blood Pressure)", pos: "Abbr", def: "The pressure of blood pushing against the walls of arteries during circulation.", category: "Abbreviations" },
+  { term: "Bronchi / Bronchial Tubes", pos: "N", def: "The two main airways that conduct air from the trachea into the lungs.", category: "Respiratory" },
+  { term: "Capillary", pos: "N", def: "The smallest blood vessels where oxygen and nutrient exchange takes place.", category: "Circulatory" },
+  { term: "Cardiology", pos: "N", def: "The hospital department that diagnoses and treats diseases of the heart and blood vessels.", category: "Departments" },
+  { term: "c/o (Complains of)", pos: "PHR", def: "Medical abbreviation indicating symptoms described by the patient (e.g., c/o SOB).", category: "Abbreviations" },
+  { term: "Contusion", pos: "N", def: "A region of injured tissue or skin in which blood capillaries have ruptured; a bruise.", category: "Anatomy" },
+  { term: "CPR", pos: "Abbr", def: "Cardiopulmonary Resuscitation; an emergency procedure combining chest compressions and artificial ventilation.", category: "First Aid" },
+  { term: "Defibrillator", pos: "N", def: "A medical machine that delivers an electric shock to restore a normal heart rhythm.", category: "Equipment" },
+  { term: "Diaphragm", pos: "N", def: "The dome-shaped muscle separating the chest cavity from the abdomen that powers breathing.", category: "Respiratory" },
+  { term: "Dx (Diagnosis)", pos: "Abbr", def: "The formal identification of the nature of an illness or other problem by examination.", category: "Abbreviations" },
+  { term: "Emphysema", pos: "N", def: "A progressive lung condition in which alveoli lose shape when exhaling, causing shortness of breath.", category: "Respiratory" },
+  { term: "Esophagus", pos: "N", def: "The muscular tube connecting the throat (pharynx) with the stomach.", category: "Digestive" },
+  { term: "HR (Heart Rate)", pos: "Abbr", def: "The number of times the heart beats per minute (bpm).", category: "Abbreviations" },
+  { term: "HTN (Hypertension)", pos: "Abbr", def: "Abnormally high blood pressure.", category: "Abbreviations" },
+  { term: "ICU (Intensive Care Unit)", pos: "Abbr", def: "A specialized hospital department providing intensive treatment for critically ill patients.", category: "Departments" },
+  { term: "IV Pump", pos: "N", def: "An electronic device used to infuse fluids, medication, or nutrients directly into a patient's vein.", category: "Equipment" },
+  { term: "Laceration", pos: "N", def: "A deep cut or tear in skin or flesh caused by hard impact or sharp edges.", category: "Anatomy" },
+  { term: "Oncology", pos: "N", def: "The medical department specializing in the diagnosis, treatment, and prevention of cancer.", category: "Departments" },
+  { term: "Pediatrics", pos: "N", def: "The branch of medicine dealing with children and their diseases.", category: "Departments" },
+  { term: "Radiology", pos: "N", def: "The hospital department using medical imaging (X-rays, MRI, CT) to diagnose conditions.", category: "Departments" },
+  { term: "Rx (Prescription)", pos: "Abbr", def: "A written directive from a medical practitioner authorizing a medicine or treatment.", category: "Abbreviations" },
+  { term: "SOB (Shortness of Breath)", pos: "Abbr", def: "Dyspnea; difficulty breathing or laboured breathing.", category: "Abbreviations" },
+  { term: "Sphygmomanometer", pos: "N", def: "An instrument for measuring blood pressure, typically consisting of an inflatable rubber cuff.", category: "Equipment" },
+  { term: "Stethoscope", pos: "N", def: "An acoustic medical device for auscultation, or listening to internal body sounds.", category: "Equipment" },
+  { term: "Trachea", pos: "N", def: "The windpipe that connects the larynx to the bronchial tubes.", category: "Respiratory" },
+  { term: "WNL (Within Normal Limits)", pos: "Abbr", def: "Medical shorthand signifying test results or vital signs fall inside standard ranges.", category: "Abbreviations" }
+];

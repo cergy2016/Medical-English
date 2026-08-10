@@ -1,0 +1,6 @@
+{
+  "name": "Medical English: Clinical Guide",
+  "description": "Interactive clinical English learning guide with 15 units, hospital diagrams, medical abbreviations, audio dialogues with text-to-speech, interactive quizzes, and glossary.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
